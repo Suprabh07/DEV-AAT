@@ -1,0 +1,393 @@
+locality,OBJECTID,latitude,longitude,description,ward_name,ward_no,zone,risk_tier,LocationName,KGISFVLID,city,elevation_m,local_elevation_depression_m,nearest_road_node_distance_m,nearest_drainage_node_distance_m
+Bhadrappa layout,1,13.0484082909097,77.5760195323719,,Kodigehalli,8,Yelahanka,High - Flood Prone,,,Bengaluru,902.7133178710938,-3.01336669921875,3225.3,1562.6
+Sampangiram Nagar,2,12.9936285184412,77.5746801037001,,Dattatreya Temple,77,West,High - Flood Prone,,,Bengaluru,905.4525146484375,-1.4791259765625,4110.9,1761.1
+KEB Compound Maththikere,3,13.0362993665224,77.5586167901292,,J P Park,17,West,High - Flood Prone,,,Bengaluru,905.6759033203125,-0.26318359375,4038.4,2420.9
+Gubbanna Layout,4,12.979208530649,77.5556456666107,,Kempapura,122,South,High - Flood Prone,,,Bengaluru,868.9156494140625,1.125,3308.0,3579.7
+Minerva Mill,5,12.9794524061035,77.5644641478985,,Okalipuram,96,West,High - Flood Prone,,,Bengaluru,898.1083984375,-2.7786865234375,4305.8,2614.9
+Binny Mill Tank Area,6,12.9687461731971,77.5680827922834,,Chalavadipalya,138,West,High - Flood Prone,,,Bengaluru,900.60205078125,-1.701171875,4701.3,2145.8
+Binny Mill Tank Area,7,12.9742403689976,77.5717029034626,,Subhash Nagar,95,West,High - Flood Prone,,,Bengaluru,908.4559936523438,-3.2235107421875,4681.7,1798.4
+Kamakshipalya Tank Slum Area,8,12.9886834477827,77.5270908138867,,Shankar Matt,75,West,High - Flood Prone,,,Bengaluru,897.5214233398438,0.26629638671875,617.0,5983.6
+Shivananda circle_Railway under pass,9,12.9877884559723,77.5778290177912,,Dattatreya Temple,77,West,High - Flood Prone,,,Bengaluru,912.1699829101562,2.61907958984375,3956.1,1403.7
+Okalipuram Junction,10,12.9826870750483,77.5689299545501,,Subhash Nagar,95,West,High - Flood Prone,,,Bengaluru,895.5994262695312,2.83843994140625,4781.5,2169.9
+Mekhri circle,11,13.0169907396307,77.5837934475058,,Ganganagar,20,East,High - Flood Prone,,,Bengaluru,934.1035766601562,3.59381103515625,2971.5,1602.6
+Railway underbridge near Kino theatre,12,12.9845070969248,77.5748676833932,,Dattatreya Temple,77,West,High - Flood Prone,,,Bengaluru,906.8690185546875,3.4295654296875,4248.4,1605.2
+Jagajeevan ram nagar,13,12.9655880581422,77.5506791839937,,Hosahalli,124,South,High - Flood Prone,,,Bengaluru,873.1062622070312,0.17913818359375,2721.7,4079.4
+Padarayan pura,14,12.9645626214676,77.5496064708584,,Hosahalli,124,South,High - Flood Prone,,,Bengaluru,871.7466430664062,-0.5035400390625,2599.4,4197.7
+Cotton pete,15,12.9666850889455,77.5654467948301,,Chalavadipalya,138,West,High - Flood Prone,,,Bengaluru,886.7929077148438,1.80908203125,4400.6,2425.5
+City Market Area,16,12.9652646790215,77.5841381432569,,Dharmaraya Swamy Temple Ward,119,South,High - Flood Prone,,,Bengaluru,903.67626953125,2.610107421875,3974.3,530.1
+Jayanagar 3rd Block LIC Colony,17,12.9297680655436,77.5895308406719,,Byrasandra,169,South,High - Flood Prone,,,Bengaluru,912.8844604492188,0.40008544921875,4525.2,540.8
+Krishnappa Garden behind Byrasandra Tank D/s,18,12.9299432220019,77.5984756164525,,Jayanagar East,170,South,High - Flood Prone,,,Bengaluru,895.4313354492188,3.5333251953125,4323.6,1436.9
+Wilson Garden Area up to Bannerghatta Road,19,12.94803361376,77.5971767211248,,Shanthi Nagar,117,East,High - Flood Prone,,,Bengaluru,901.6931762695312,-1.72003173828125,3899.6,1234.8
+Arekempannahalli Area,20,12.9462654306049,77.5931066062809,,Jayanagar,153,South,High - Flood Prone,,,Bengaluru,903.6094970703125,-2.45361328125,4027.0,771.3
+Marehahalli Tank,21,12.9153014272189,77.5884362542258,,Byrasandra,169,South,High - Flood Prone,,,Bengaluru,908.0301513671875,1.05401611328125,4899.8,790.2
+Bismillanagar – Agencies,22,12.9258533949181,77.6021990381511,,Suddgunte Palya,152,South,High - Flood Prone,,,Bengaluru,896.89599609375,-2.7027587890625,4409.8,1871.3
+Ejipura,23,12.938392303162,77.6308201304403,,Ejipura,148,South,High - Flood Prone,,,Bengaluru,891.3013916015625,-4.6033935546875,5281.8,4126.4
+Koramangala Slum,24,12.9248172689016,77.6279742060404,,Koramangala,151,South,High - Flood Prone,,,Bengaluru,900.3828125,1.43878173828125,5354.7,3993.0
+Cholurpalya,25,12.9720098012112,77.549050659257,,Hosahalli,124,South,High - Flood Prone,,,Bengaluru,872.1282958984375,-1.57220458984375,2544.5,4283.7
+Bapujinagar,26,12.9567706596381,77.5397292977655,,Hampinagar,133,South,High - Flood Prone,,,Bengaluru,854.0355224609375,-1.10693359375,1486.1,5302.6
+Sanjaya Gandhi Slum Area,27,12.9272333443431,77.5924590296566,,Jayanagar,153,South,High - Flood Prone,,,Bengaluru,918.4326782226562,-0.82464599609375,4496.2,836.3
+NGV to HSR Layout,28,12.9485540001667,77.6201472893617,,Nilasandra,116,South,High - Flood Prone,,,Bengaluru,883.0407104492188,0.60406494140625,4396.4,2933.1
+Shanthi Nagar,29,12.9542588171904,77.5932394856098,,Shanthi Nagar,117,East,High - Flood Prone,,,Bengaluru,888.9854736328125,0.0845947265625,3833.9,811.3
+Vidyapeeta circle,30,12.9333959675497,77.560866420845,,Hanumanth Nagar,155,South,High - Flood Prone,,,Bengaluru,909.2284545898438,0.62286376953125,3949.5,2910.0
+Srinvas nagar,31,12.9355822257389,77.5547781949542,,Rayapuram,137,West,High - Flood Prone,,,Bengaluru,891.931396484375,-0.835205078125,3260.6,3594.7
+KH Road,32,12.9554637045861,77.5920319676972,,Siddapura,144,South,High - Flood Prone,,,Bengaluru,891.653076171875,2.0096435546875,3841.7,688.3
+Magadi Police station,33,12.9744908364828,77.5515100928131,,Rayapuram,137,West,High - Flood Prone,,,Bengaluru,878.4816284179688,0.420166015625,2828.3,4017.5
+RPC layout,34,12.9627817776568,77.5378980802288,,Gali Anjanaya Temple,157,South,High - Flood Prone,,,Bengaluru,864.7208251953125,1.815673828125,1268.5,5362.0
+Ghali Anjaneya temple road,35,12.9527270765932,77.5412892455988,,Hampinagar,133,South,High - Flood Prone,,,Bengaluru,838.9191284179688,2.40875244140625,1675.3,5121.4
+Brindavananagar below Matthikere Tank Market,36,13.0348090486984,77.5551490591783,,J P Park,17,West,High - Flood Prone,,,Bengaluru,905.771728515625,2.05291748046875,3671.4,2722.9
+Shankarappa Garden Gopalapura,37,12.9216713081842,77.5230110502165,,Rajarajeshwari Nagar,160,RR Nagar,High - Flood Prone,,,Bengaluru,838.9514770507812,1.16021728515625,1114.2,7221.6
+Kamakshipalya Tank Slum Area,38,12.9928063456362,77.5220423616625,,Vrisabhavathi Nagar,102,West,High - Flood Prone,,,Bengaluru,857.7103881835938,-1.36285400390625,894.2,6441.8
+Yeshwanthpur Railway station,39,13.0237767512959,77.5503772276235,,J P Park,17,West,High - Flood Prone,,,Bengaluru,915.7505493164062,0.63421630859375,3065.7,3309.1
+BEML Layout in RR Nagar,40,12.9077359056874,77.5196606016522,,Rajarajeshwari Nagar,160,RR Nagar,High - Flood Prone,,,Bengaluru,844.6073608398438,-0.44818115234375,1591.5,7635.8
+Nayandahalli,41,12.9410926623963,77.5247623890697,,Nayandahalli,131,West,High - Flood Prone,,,Bengaluru,818.5648193359375,2.4041748046875,597.2,6851.8
+Kengeri Yellamma temple,42,12.8989117811536,77.4827357145787,,Ullalu,130,RR Nagar,High - Flood Prone,,,Bengaluru,798.3951416015625,-1.565673828125,5250.3,11472.5
+"Bhovi Colony, near Sane Guruvanahalli Tank",43,13.0120970535359,77.6762073762645,,Rammurthynagar,26,Mahadevapura,High - Flood Prone,,,Bengaluru,897.1350708007812,-0.3114013671875,8794.9,8914.1
+HAL Airport Road,44,12.9545043770751,77.6822640125691,,Vijnana Nagar,81,Mahadevapura,High - Flood Prone,,,Bengaluru,891.6576538085938,-1.87060546875,9894.8,9691.4
+Sulthan Palya Main Road,45,13.029909094329,77.6047832157688,,Hebbala,21,East,High - Flood Prone,,,Bengaluru,907.500244140625,2.04376220703125,1905.6,953.2
+Pillappa Garden – Agencies,46,13.0259073108735,77.5911778338861,,Hebbala,21,East,High - Flood Prone,,,Bengaluru,915.969970703125,-1.544189453125,2291.0,862.2
+Anandanagara,47,13.0313282901683,77.5913121170567,,Hebbala,21,East,High - Flood Prone,,,Bengaluru,908.0526123046875,0.1251220703125,2170.1,922.6
+"Miller Tank,",48,12.9919937964763,77.5980641442409,,Shivaji Nagar,92,East,High - Flood Prone,,,Bengaluru,916.421630859375,4.02532958984375,2822.2,403.7
+"Miller Tank,  Chinnappa Garden",49,13.0022055362563,77.6029722401728,,Shivaji Nagar,92,East,High - Flood Prone,,,Bengaluru,918.7393798828125,0.85247802734375,2550.7,610.3
+Saraswathipuram – Jogu Palya,50,12.9723832240064,77.6328895046426,,Jogupalya,89,East,High - Flood Prone,,,Bengaluru,890.974853515625,-0.447265625,4838.5,4086.9
+K R Garden,51,12.9540152394115,77.6561560190804,,Konena Agrahara,113,East,High - Flood Prone,,,Bengaluru,883.8562622070312,0.31427001953125,7236.6,6766.4
+Rudrappa Garden,52,12.9599637430321,77.6179956694604,,Nilasandra,116,South,High - Flood Prone,,,Bengaluru,892.3560180664062,0.2523193359375,4035.8,2585.1
+TV tower-Jaymahal extension,53,13.0080769194141,77.5919039680898,,Hebbala,21,East,High - Flood Prone,,,Bengaluru,936.1331787109375,-0.61669921875,2639.0,667.3
+hotel Chalukya Junction,54,12.9844988501416,77.5881613485635,,Dharmaraya Swamy Temple Ward,119,South,High - Flood Prone,,,Bengaluru,929.5364990234375,2.936279296875,3342.9,961.5
+Dommlur,55,12.9609332364794,77.638739052261,,Jeevanbhima Nagar,88,East,High - Flood Prone,,,Bengaluru,887.9136352539062,0.58306884765625,5522.1,4797.9
+Ulsoor,56,12.9819583642869,77.6239676660707,,Halsoor,90,East,High - Flood Prone,,,Bengaluru,897.7029418945312,0.19720458984375,3967.5,3046.5
+DJ Halli,57,13.0092675390655,77.6102881503737,,Bharathi Nagar,91,East,High - Flood Prone,,,Bengaluru,916.6792602539062,-0.74261474609375,2573.7,1422.5
+KR circle Underpass,58,12.9754291432402,77.5873230437196,,Dharmaraya Swamy Temple Ward,119,South,High - Flood Prone,,,Bengaluru,915.1751708984375,2.30975341796875,3583.7,725.8
+"Ashok Nagar
+,museum road",59,12.9707756363863,77.6047966021774,,Shivaji Nagar,92,East,High - Flood Prone,,,Bengaluru,909.1806640625,2.61590576171875,3333.2,1218.1
+UB city  road,60,12.9713287895918,77.596618073961,,Shanthi Nagar,117,East,High - Flood Prone,,,Bengaluru,901.4840698242188,6.06072998046875,3346.1,916.5
+New Thippasandra,61,12.9720323148392,77.6541428920762,,Konena Agrahara,113,East,High - Flood Prone,,,Bengaluru,898.1904296875,-0.576171875,6820.1,6467.6
+Cox town,62,12.9954416110413,77.6234084406428,,Halsoor,90,East,High - Flood Prone,,,Bengaluru,914.8970947265625,-2.2728271484375,3678.5,2930.8
+Thippasandra,63,12.9737073498141,77.6468109190841,,Konena Agrahara,113,East,High - Flood Prone,,,Bengaluru,892.6967163085938,2.94110107421875,6081.1,5637.1
+Indiranagar 80ft road,64,12.9688733328378,77.6477438290099,,Konena Agrahara,113,East,High - Flood Prone,,,Bengaluru,891.74658203125,0.46099853515625,6233.6,5760.5
+Pulakeshinagara,65,12.9968405532487,77.6099036344411,,Bharathi Nagar,91,East,High - Flood Prone,,,Bengaluru,923.1410522460938,-3.61431884765625,2840.6,1407.5
+Banaswadi,66,13.0119037874296,77.6471286288786,,Horamavu,25,Mahadevapura,High - Flood Prone,,,Bengaluru,902.156982421875,-0.0982666015625,5674.2,5609.8
+Sarjapur road,67,13.0065860880774,77.4993792626398,,Chokkasandra,39,Dasarahalli,High - Flood Prone,,,Bengaluru,916.692626953125,1.4642333984375,2355.1,8717.5
+NGV to HSR Layout,68,12.9067696947654,77.647667755358,,HSR Layout,174,Bommanahalli,High - Flood Prone,,,Bengaluru,902.0573120117188,0.02197265625,7155.7,6188.5
+Kallena Agrahara in Arekere,69,12.8709701779312,77.5935020858486,,JP Nagar,177,Bommanahalli,High - Flood Prone,,,Bengaluru,922.7786865234375,4.0491943359375,5822.3,2009.1
+RR Layout in Arekere & Hulimavu junction,70,12.8842403779908,77.5965807107272,,JP Nagar,177,Bommanahalli,High - Flood Prone,,,Bengaluru,905.7364501953125,1.16632080078125,5454.9,1909.0
+Mantri Lake view Appartment Next to Talagattapura Lake,1,12.867499000001,77.5324350003062,,Hemmigepura,198,RR Nagar,Medium - Flood Vulnerable,Mantri Lake view Appartment Next to Talagattapura Lake,1.0,Bengaluru,868.84130859375,-1.19342041015625,2447.4,6421.0
+Kendriya nagara,2,12.8717750001904,77.5280829995545,,Hemmigepura,198,RR Nagar,Medium - Flood Vulnerable,Kendriya nagara,2.0,Bengaluru,878.0632934570312,1.44586181640625,2260.8,6866.1
+Raghuvanahalli,3,12.8777110000686,77.5426940003978,,Hemmigepura,198,RR Nagar,Medium - Flood Vulnerable,Raghuvanahalli,3.0,Bengaluru,882.04931640625,1.57763671875,2781.3,5234.3
+"Balaji Layout, Kanakapura Road",4,12.877864999889,77.5412729999903,,Hemmigepura,198,RR Nagar,Medium - Flood Vulnerable,"Balaji Layout, Kanakapura Road",4.0,Bengaluru,875.0238037109375,1.99114990234375,2675.8,5386.5
+Singasandra Country club road,5,12.8789069996308,77.6374179998471,,Begur,192,Bommanahalli,Medium - Flood Vulnerable,Singasandra Country club road,5.0,Bengaluru,907.8648681640625,-1.23822021484375,6887.0,5502.6
+Someshwara layout Arekere,6,12.8799690003176,77.6040510003254,,Arakere,193,Bommanahalli,Medium - Flood Vulnerable,Someshwara layout Arekere,6.0,Bengaluru,904.3712158203125,-2.3231201171875,5536.3,2582.7
+BDA layout Hulimavu,7,12.8805180001676,77.6039869998664,,Arakere,193,Bommanahalli,Medium - Flood Vulnerable,BDA layout Hulimavu,7.0,Bengaluru,901.0745239257812,1.499755859375,5522.6,2568.7
+Kempamma layout RSD Arekere,8,12.8805860001823,77.6044149998363,,Arakere,193,Bommanahalli,Medium - Flood Vulnerable,Kempamma layout RSD Arekere,8.0,Bengaluru,902.6124877929688,-1.41326904296875,5523.5,2605.8
+Hulimavu Sri Lanka colony,9,12.8817559999585,77.608253000444,,Arakere,193,Bommanahalli,Medium - Flood Vulnerable,Hulimavu Sri Lanka colony,9.0,Bengaluru,892.3031005859375,0.9932861328125,5537.6,2946.8
+Hosur road near Royal Enfield show room,10,12.8859370001465,77.6420749998582,,Singasandra,191,Bommanahalli,Medium - Flood Vulnerable,Hosur road near Royal Enfield show room,10.0,Bengaluru,900.9346313476562,-2.47259521484375,7081.6,5854.2
+Anugraha layout Billekahalli,11,12.8965700001818,77.611508000245,,Bilekhalli,188,Bommanahalli,Medium - Flood Vulnerable,Anugraha layout Billekahalli,11.0,Bengaluru,891.3585815429688,-0.7972412109375,5246.7,3107.8
+Doddakannelli,12,12.8978170003302,77.6929070003515,,Bellandur,150,Bommanahalli,Medium - Flood Vulnerable,Doddakannelli,12.0,Bengaluru,883.0948486328125,0.35565185546875,11560.7,11141.4
+Garebhavipalya NH  service road junction,13,12.9009220002675,77.6331209998401,,Hongasandra,189,Bommanahalli,Medium - Flood Vulnerable,Garebhavipalya NH  service road junction,13.0,Bengaluru,884.8922729492188,1.66094970703125,6166.5,4797.5
+Oxford college NH Junction,14,12.9013600001532,77.6314429996222,,Hongasandra,189,Bommanahalli,Medium - Flood Vulnerable,Oxford college NH Junction,14.0,Bengaluru,884.7313232421875,-1.3472900390625,6048.8,4633.1
+Anugraha layout RSD phase 1,15,12.9018859997625,77.6112620004318,,Bilekhalli,188,Bommanahalli,Medium - Flood Vulnerable,Anugraha layout RSD phase 1,15.0,Bengaluru,887.6338500976562,-0.67498779296875,5114.0,3019.4
+Dollars Colony JP Nagar,16,12.9033309997057,77.5988530001048,,JP Nagar,177,Bommanahalli,Medium - Flood Vulnerable,Dollars Colony JP Nagar,16.0,Bengaluru,891.40625,1.2037353515625,4968.7,1766.6
+Dollars Colony NS palya (BTM 2nd stage),17,12.9044550001162,77.6028070002702,,Bilekhalli,188,Bommanahalli,Medium - Flood Vulnerable,Dollars Colony NS palya (BTM 2nd stage),17.0,Bengaluru,889.661865234375,2.9755859375,4933.5,2132.2
+Hongasandara Ambedkar Nagar,18,12.9047820003245,77.6267580001024,,Bommanahalli,175,Bommanahalli,Medium - Flood Vulnerable,Hongasandara Ambedkar Nagar,18.0,Bengaluru,900.4048461914062,0.19281005859375,5694.8,4153.0
+NS palya RSD,19,12.9049030001327,77.6030360002863,,Bilekhalli,188,Bommanahalli,Medium - Flood Vulnerable,NS palya RSD,19.0,Bengaluru,893.9354858398438,-0.7896728515625,4923.4,2150.0
+HSR sector 2 Garden layout,20,12.909073000038,77.6449330003609,,HSR Layout,174,Bommanahalli,Medium - Flood Vulnerable,HSR sector 2 Garden layout,20.0,Bengaluru,897.879638671875,0.2462158203125,6892.1,5881.8
+HSR 3rd sector lead off drains,21,12.9093590002885,77.6415849997452,,HSR Layout,174,Bommanahalli,Medium - Flood Vulnerable,HSR 3rd sector lead off drains,21.0,Bengaluru,884.4620361328125,2.1011962890625,6620.4,5534.4
+BEML layout,22,12.9110659996409,77.5127089997889,,Hemmigepura,198,RR Nagar,Medium - Flood Vulnerable,BEML layout,22.0,Bengaluru,824.709228515625,-2.08203125,2052.5,8393.0
+Sector 6 lead off drains surrounding 5th and 9th main,23,12.911655000009,77.6324019996395,,HSR Layout,174,Bommanahalli,Medium - Flood Vulnerable,Sector 6 lead off drains surrounding 5th and 9th main,23.0,Bengaluru,880.1246337890625,0.986572265625,5907.0,4589.4
+Navodaya Layout,25,12.9140560001083,77.574917000122,,Shakambari Nagar,179,South,Medium - Flood Vulnerable,Navodaya Layout,25.0,Bengaluru,915.9608764648438,0.47418212890625,5589.6,1514.7
+BTM layout,26,12.9157499999453,77.6167499995868,,BTM Layout,176,South,Medium - Flood Vulnerable,BTM layout,26.0,Bengaluru,891.1710205078125,-2.63507080078125,4965.1,3125.7
+"Near Kapi Katte hotel, BEML Layout, 3rd Stage",27,12.9157930001939,77.5205070003507,,Rajarajeshwari Nagar,160,RR Nagar,Medium - Flood Vulnerable,"Near Kapi Katte hotel, BEML Layout, 3rd Stage",27.0,Bengaluru,822.707275390625,2.1507568359375,1372.1,7518.3
+Shankarappa Layout to BEML gate,28,12.9164060001552,77.5225559997874,,Rajarajeshwari Nagar,160,RR Nagar,Medium - Flood Vulnerable,Shankarappa Layout to BEML gate,28.0,Bengaluru,825.258544921875,2.5810546875,1253.6,7285.0
+RR nagar BEML 5th stage near Kapi katte hotel,29,12.9164329997018,77.5208829999744,,Rajarajeshwari Nagar,160,RR Nagar,Medium - Flood Vulnerable,RR nagar BEML 5th stage near Kapi katte hotel,29.0,Bengaluru,822.4647827148438,1.68988037109375,1336.9,7474.2
+Hosur road Jayadeva flyover to Udupi Garden Signal,30,12.9164720003761,77.599888999588,,JP Nagar,177,South,Medium - Flood Vulnerable,Hosur road Jayadeva flyover to Udupi Garden Signal,30.0,Bengaluru,907.3465576171875,3.4093017578125,4642.1,1703.6
+Silk Board junction,31,12.9171940003384,77.6227219995918,,Bommanahalli,175,South,Medium - Flood Vulnerable,Silk Board junction,31.0,Bengaluru,882.8602905273438,-0.32904052734375,5208.5,3605.3
+Global Village Joining V Valley at Global Village Property,32,12.918066999854,77.5019910002475,,Hemmigepura,198,RR Nagar,Medium - Flood Vulnerable,Global Village Joining V Valley at Global Village Property,32.0,Bengaluru,801.10888671875,-3.60107421875,3028.5,9323.1
+Silk Board,33,12.9186389995745,77.6218890001268,,Jakkasandra,173,South,Medium - Flood Vulnerable,Silk Board,33.0,Bengaluru,882.5616455078125,0.0362548828125,5134.0,3509.2
+Gunjur,34,12.9210900003641,77.7324980001139,,Varthuru,149,Mahadevapura,Medium - Flood Vulnerable,Gunjur,34.0,Bengaluru,880.836669921875,-0.9970703125,15551.4,15456.2
+Bannerghatta road near Oakyard Apartment,35,12.9216939998662,77.5999439997024,,Jayanagar East,170,South,Medium - Flood Vulnerable,Bannerghatta road near Oakyard Apartment,35.0,Bengaluru,891.5363159179688,4.40716552734375,4514.5,1659.3
+"Heorhalli, Mahadeshwara Nagara",36,12.9222039999469,77.5114800003827,,Hemmigepura,198,RR Nagar,Medium - Flood Vulnerable,"Heorhalli, Mahadeshwara Nagara",36.0,Bengaluru,809.1528930664062,1.6639404296875,2011.5,8353.0
+Basaveshwara Circle BEML 3rd stage,37,12.9228170001818,77.5185219998343,,Rajarajeshwari Nagar,160,RR Nagar,Medium - Flood Vulnerable,Basaveshwara Circle BEML 3rd stage,37.0,Bengaluru,820.3870849609375,0.046875,1370.4,7688.8
+Gurappanapalya Banneragatta main road,38,12.9230000002928,77.6004439997076,,Gurappanapalya,171,South,Medium - Flood Vulnerable,Gurappanapalya Banneragatta main road,38.0,Bengaluru,893.8526000976562,0.94384765625,4480.7,1701.6
+Gurudutta Layout to Sapthagiri Layout,39,12.9232390000653,77.5389369996774,,Rajarajeshwari Nagar,160,RR Nagar,Medium - Flood Vulnerable,Gurudutta Layout to Sapthagiri Layout,39.0,Bengaluru,847.7815551757812,-0.71929931640625,1704.4,5415.3
+Pattanagere main road beside RV college,40,12.9234149999601,77.5050029996364,,Hemmigepura,198,RR Nagar,Medium - Flood Vulnerable,Pattanagere main road beside RV college,40.0,Bengaluru,796.4752197265625,-0.730712890625,2661.7,8961.3
+"Near Dattarthraya Temple, Hosakerehalli",41,12.9246960001373,77.5391330000573,,Hosakerehalli,161,South,Medium - Flood Vulnerable,"Near Dattarthraya Temple, Hosakerehalli",41.0,Bengaluru,843.9193725585938,0.39508056640625,1702.2,5389.5
+Halagevadeyarahalli lake to Kenchenahalli  lake,42,12.9248170004001,77.5215560001489,,Rajarajeshwari Nagar,160,RR Nagar,Medium - Flood Vulnerable,Halagevadeyarahalli lake to Kenchenahalli  lake,42.0,Bengaluru,830.401611328125,-0.45281982421875,1120.7,7380.7
+Tavarekere Main road,43,12.9249439996397,77.6090279999762,,Madivala,172,South,Medium - Flood Vulnerable,Tavarekere Main road,43.0,Bengaluru,889.4284057617188,3.55438232421875,4511.8,2406.7
+Bellandur,44,12.926463999968,77.6781159995721,,Bellandur,150,Mahadevapura,Medium - Flood Vulnerable,Bellandur,44.0,Bengaluru,879.6724243164062,-0.95245361328125,9746.5,9346.3
+"Jawaregowdana Doddi, Bangarappa Nagara",45,12.9285690002317,77.5203309995722,,Rajarajeshwari Nagar,160,RR Nagar,Medium - Flood Vulnerable,"Jawaregowdana Doddi, Bangarappa Nagara",45.0,Bengaluru,815.9857788085938,-0.35516357421875,1128.0,7439.4
+Sarjapura road,46,12.9287960003197,77.7179079998361,,Varthuru,149,Mahadevapura,Medium - Flood Vulnerable,Sarjapura road,46.0,Bengaluru,886.564208984375,0.559814453125,13914.6,13788.7
+Bannerghatta Road near spar super market,47,12.9302500000676,77.6010279998388,,Suddgunte Palya,152,South,Medium - Flood Vulnerable,Bannerghatta Road near spar super market,47.0,Bengaluru,904.0556640625,-6.12884521484375,4302.3,1715.9
+Near DIAT college,48,12.9315919998495,77.5129919999065,,Rajarajeshwari Nagar,160,RR Nagar,Medium - Flood Vulnerable,Near DIAT college,48.0,Bengaluru,805.8663330078125,0.7882080078125,1750.0,8082.9
+Gulbarga Calony RBI extension,49,12.9319170000067,77.5939170002161,,Jayanagar,153,South,Medium - Flood Vulnerable,Gulbarga Calony RBI extension,49.0,Bengaluru,911.074462890625,-2.03778076171875,4348.8,930.4
+"Hosakerehalli, near D'souza Nagara",50,12.9320229995686,77.5353230002493,,Hosakerehalli,161,South,Medium - Flood Vulnerable,"Hosakerehalli, near D'souza Nagara",50.0,Bengaluru,831.9904174804688,2.115234375,1246.4,5807.3
+Ideal Homes beside Akkamahadevi choultry,51,12.9327910000653,77.5168580003841,,Rajarajeshwari Nagar,160,RR Nagar,Medium - Flood Vulnerable,Ideal Homes beside Akkamahadevi choultry,51.0,Bengaluru,808.5606689453125,-0.18072509765625,1355.0,7700.4
+Byrasandara Fire station,52,12.9329440004321,77.5889720000425,,Byrasandra,169,South,Medium - Flood Vulnerable,Byrasandara Fire station,52.0,Bengaluru,924.5390625,-8.65509033203125,4471.2,440.7
+Koramangala 4 th block,53,12.9338059995997,77.6303889996797,,Ejipura,148,South,Medium - Flood Vulnerable,Koramangala 4 th block,53.0,Bengaluru,883.8207397460938,0.92071533203125,5338.8,4129.9
+ST Bed Koramangala,54,12.9347220002171,77.6301390003163,,Ejipura,148,South,Medium - Flood Vulnerable,ST Bed Koramangala,54.0,Bengaluru,882.7188110351562,1.60809326171875,5303.7,4094.6
+Panathur,55,12.9363549996158,77.7050130001721,,Varthuru,149,Mahadevapura,Medium - Flood Vulnerable,Panathur,55.0,Bengaluru,876.8968505859375,-0.738037109375,12468.6,12312.4
+Sony Signal to Maharaja signal in Koramangala,56,12.9368889998067,77.6264169996428,,Koramangala,151,South,Medium - Flood Vulnerable,Sony Signal to Maharaja signal in Koramangala,56.0,Bengaluru,884.3124389648438,2.35882568359375,5012.0,3694.1
+Varthur police station,57,12.9380780003797,77.7468440000649,,Varthuru,149,Mahadevapura,Medium - Flood Vulnerable,Varthur police station,57.0,Bengaluru,872.574462890625,-0.353271484375,17013.6,17025.6
+Ejipura Ashwini layout,58,12.9386389997591,77.6287500002291,,Ejipura,148,South,Medium - Flood Vulnerable,Ejipura Ashwini layout,58.0,Bengaluru,883.4542846679688,0.47125244140625,5132.1,3910.9
+Balagere,59,12.9389319999565,77.7231780003678,,Varthuru,149,Mahadevapura,Medium - Flood Vulnerable,Balagere,59.0,Bengaluru,870.40087890625,1.307861328125,14413.2,14350.7
+Sonnenahalli Bridge Upstream  Gollarahatti,60,12.9420450004498,77.4829419999122,,Ullalu,130,RR Nagar,Medium - Flood Vulnerable,Sonnenahalli Bridge Upstream  Gollarahatti,60.0,Bengaluru,811.2521362304688,0.34039306640625,4804.5,11011.5
+RV Teachers College,61,12.943583000005,77.5814719998392,,Jayanagar,153,South,Medium - Flood Vulnerable,RV Teachers College,61.0,Bengaluru,912.9662475585938,-2.12957763671875,4584.9,554.6
+Nayandahalli and near Railway track,62,12.944652999721,77.525586000155,,Nayandahalli,131,West,Medium - Flood Vulnerable,Nayandahalli and near Railway track,62.0,Bengaluru,822.0836181640625,3.0595703125,483.9,6724.4
+Ranganatha Colony,63,12.9453019997598,77.5350700000603,,Deepanjali Nagar,158,South,Medium - Flood Vulnerable,Ranganatha Colony,63.0,Bengaluru,823.9893798828125,8.6619873046875,1048.2,5825.9
+"Nayandahalli Junction, Mysore road",64,12.9454799999144,77.5289369997109,,Deepanjali Nagar,158,South,Medium - Flood Vulnerable,"Nayandahalli Junction, Mysore road",64.0,Bengaluru,813.265625,1.05731201171875,510.6,6411.8
+Siddpapura gate,65,12.9463060000123,77.5896389996749,,Siddapura,144,South,Medium - Flood Vulnerable,Siddpapura gate,65.0,Bengaluru,911.5674438476562,0.591064453125,4137.7,377.2
+Kempegowda Nagar,66,12.9472350000525,77.5633780004369,,Hanumanth Nagar,155,South,Medium - Flood Vulnerable,Kempegowda Nagar,66.0,Bengaluru,922.047119140625,-11.2156982421875,4184.2,2608.0
+Anjanappa Layout to Kempegowda Nagara,67,12.9473279997002,77.5633749999135,,Hanumanth Nagar,155,South,Medium - Flood Vulnerable,Anjanappa Layout to Kempegowda Nagara,67.0,Bengaluru,922.047119140625,-11.2156982421875,4183.6,2608.4
+Rajendra Nagar slum opp KPWD quarters,68,12.9478609998277,77.6191940003729,,Nilasandra,116,South,Medium - Flood Vulnerable,Rajendra Nagar slum opp KPWD quarters,68.0,Bengaluru,883.0095825195312,1.3262939453125,4360.4,2848.4
+Vinayaka layout,69,12.9495949995645,77.4876939998255,,Ullalu,130,RR Nagar,Medium - Flood Vulnerable,Vinayaka layout,69.0,Bengaluru,837.1544189453125,-2.1031494140625,4287.5,10440.9
+S G R Dental college,70,12.9499429997715,77.7006789995642,,Bellandur,150,Mahadevapura,Medium - Flood Vulnerable,S G R Dental college,70.0,Bengaluru,880.2679443359375,-4.3802490234375,11895.6,11780.7
+Ejipura opp army land,71,12.9503890003974,77.6258889999632,,Vannarpet,115,East,Medium - Flood Vulnerable,Ejipura opp army land,71.0,Bengaluru,887.4710083007812,2.75653076171875,4708.5,3495.4
+Kavika Bridge to Nice road bridge,72,12.9505679997939,77.538597000007,,Gali Anjanaya Temple,157,South,Medium - Flood Vulnerable,Kavika Bridge to Nice road bridge,72.0,Bengaluru,834.897216796875,3.633544921875,1385.3,5426.0
+Anepalya junction,73,12.9509999995556,77.6056110001208,,Shanthi Nagar,117,East,Medium - Flood Vulnerable,Anepalya junction,73.0,Bengaluru,888.525634765625,-0.01715087890625,3823.3,1661.8
+JK Pura,74,12.9511669997171,77.5989999996095,,Shanthi Nagar,117,East,Medium - Flood Vulnerable,JK Pura,74.0,Bengaluru,888.5420532226562,1.9306640625,3802.3,1406.1
+Anepalya Gajendranagar SWD surroundings,75,12.951944000318,77.6059440001871,,Shanthi Nagar,117,East,Medium - Flood Vulnerable,Anepalya Gajendranagar SWD surroundings,75.0,Bengaluru,889.6831665039062,0.38580322265625,3805.2,1663.2
+Wilson garden PWD quarters,76,12.9529720003271,77.5968330003742,,Shanthi Nagar,117,East,Medium - Flood Vulnerable,Wilson garden PWD quarters,76.0,Bengaluru,887.435791015625,2.0765380859375,3785.3,1206.6
+"Sri Galianjaneya  swamy temple, Mysore road",77,12.9530350001226,77.5412530000206,,Hampinagar,133,South,Medium - Flood Vulnerable,"Sri Galianjaneya  swamy temple, Mysore road",77.0,Bengaluru,837.5387573242188,3.65948486328125,1670.1,5125.8
+VV Puram Law College to Mallathhali tank,78,12.9537479997871,77.5742830002665,,Vishveshwara Puram,143,South,Medium - Flood Vulnerable,VV Puram Law College to Mallathhali tank,78.0,Bengaluru,906.1502685546875,0.93585205078125,4848.0,1381.0
+Deepa nursing home,79,12.9550209998133,77.6905489997383,,Marathahalli,86,Mahadevapura,Medium - Flood Vulnerable,Deepa nursing home,79.0,Bengaluru,874.8575439453125,-2.4471435546875,10769.0,10623.3
+BDA Layout Konena Agrahara,80,12.9556239996646,77.6490480004463,,Konena Agrahara,113,East,Medium - Flood Vulnerable,BDA Layout Konena Agrahara,80.0,Bengaluru,890.1041870117188,1.67474365234375,6534.9,5968.0
+Thubarahalli,81,12.9556519996609,77.7205450004042,,Doddanekkundi,85,Mahadevapura,Medium - Flood Vulnerable,Thubarahalli,81.0,Bengaluru,879.849853515625,1.64935302734375,14015.0,14010.6
+Micheal church,82,12.9561390000171,77.5970280003726,,Shanthi Nagar,117,East,Medium - Flood Vulnerable,Micheal church,82.0,Bengaluru,889.7296752929688,3.81561279296875,3705.6,1241.5
+Ramagondanahalli,83,12.9561819998388,77.7410439996623,,Hagadur,84,Mahadevapura,Medium - Flood Vulnerable,Ramagondanahalli,83.0,Bengaluru,869.218505859375,1.83306884765625,16270.8,16330.1
+"Hosaguddadahalli, Bapujinagara",84,12.9563169999223,77.5425799995643,,Bapuji Nagar,134,South,Medium - Flood Vulnerable,"Hosaguddadahalli, Bapujinagara",84.0,Bengaluru,842.1116943359375,2.5853271484375,1809.5,4978.4
+Varthur,85,12.9569400002218,77.7359389999681,,Hagadur,84,Mahadevapura,Medium - Flood Vulnerable,Varthur,85.0,Bengaluru,878.0480346679688,0.48614501953125,15702.0,15750.5
+Chamarajapet,86,12.9570390000152,77.5620830002074,,Chamrajpet,140,West,Medium - Flood Vulnerable,Chamarajapet,86.0,Bengaluru,902.1212158203125,-1.70501708984375,4020.8,2768.0
+Nari Halla,87,12.957241999757,77.5686809997419,,Chamrajpet,140,West,Medium - Flood Vulnerable,Nari Halla,87.0,Bengaluru,905.1009521484375,-5.9556884765625,4770.2,2023.5
+NGEF layout,88,12.9576869996214,77.5144290004146,,Nagarbhavi,128,West,Medium - Flood Vulnerable,NGEF layout,88.0,Bengaluru,826.0667724609375,9.127685546875,1407.3,7611.5
+Varthur Columbia Asia hospital,89,12.9584879997902,77.7449189996862,,Hagadur,84,Mahadevapura,Medium - Flood Vulnerable,Varthur Columbia Asia hospital,89.0,Bengaluru,863.9444580078125,0.09820556640625,16687.8,16764.9
+Backside Fortis Hospital NGEF Layout,90,12.9592619996094,77.5113029995796,,Jnana Bharathi,129,RR Nagar,Medium - Flood Vulnerable,Backside Fortis Hospital NGEF Layout,90.0,Bengaluru,822.3670043945312,0.77874755859375,1758.4,7904.8
+Munnekolalu,91,12.9598240002569,77.7080749997724,,Doddanekkundi,85,Mahadevapura,Medium - Flood Vulnerable,Munnekolalu,91.0,Bengaluru,884.380859375,-6.528564453125,12624.4,12590.5
+Nandhini hotel backside on 100 feet road Indiranagar,92,12.96111100043,77.6430559997718,,Jeevanbhima Nagar,88,East,Medium - Flood Vulnerable,Nandhini hotel backside on 100 feet road Indiranagar,92.0,Bengaluru,884.1199340820312,1.09027099609375,5903.5,5274.3
+Kumbaragundi,93,12.9621110002995,77.582806000285,,Dharmaraya Swamy Temple Ward,119,South,Medium - Flood Vulnerable,Kumbaragundi,93.0,Bengaluru,897.7962036132812,-1.92144775390625,4117.6,559.2
+Mallathahalli lake inlet Muddaiahna palya road,94,12.9624099995629,77.4919100002234,,Herohalli,72,RR Nagar,Medium - Flood Vulnerable,Mallathahalli lake inlet Muddaiahna palya road,94.0,Bengaluru,838.2777709960938,2.4554443359375,3729.0,9878.5
+Kumbargundi lead off drains,95,12.9624170000544,77.5839720004376,,Dharmaraya Swamy Temple Ward,119,South,Medium - Flood Vulnerable,Kumbargundi lead off drains,95.0,Bengaluru,901.0548095703125,-4.07122802734375,4044.1,479.9
+Osaman Khan  road near KR Market,96,12.9630000001948,77.5798060002524,,Dharmaraya Swamy Temple Ward,119,South,Medium - Flood Vulnerable,Osaman Khan  road near KR Market,96.0,Bengaluru,898.9481201171875,-1.2320556640625,4286.0,847.9
+Palm grove road,97,12.9637220001151,77.6146390004251,,Shantala Nagar,111,East,Medium - Flood Vulnerable,Palm grove road,97.0,Bengaluru,891.8250122070312,2.59844970703125,3789.4,2206.0
+Cheluvadipalya Near by  Good Shed Road,98,12.9653170002783,77.5665249996156,,Chalavadipalya,138,West,Medium - Flood Vulnerable,Cheluvadipalya Near by  Good Shed Road,98.0,Bengaluru,893.2238159179688,0.76580810546875,4522.7,2298.7
+Bande Maramma Temple behind Nagarabhavi 10th cross Bus Stop,100,12.9657029995558,77.517394000081,,Kottegepalya,73,RR Nagar,Medium - Flood Vulnerable,Bande Maramma Temple behind Nagarabhavi 10th cross Bus Stop,100.0,Bengaluru,835.6652221679688,0.02227783203125,1063.9,7221.1
+Rayapuram near Govt. Maternity Hospital,101,12.9658829998577,77.5526190001116,,Rayapuram,137,West,Medium - Flood Vulnerable,Rayapuram near Govt. Maternity Hospital,101.0,Bengaluru,883.94140625,-3.1842041015625,2942.3,3861.3
+Malagala main road to Vrishabhavathi Valley,102,12.9659500000668,77.5174889995426,,Kottegepalya,73,RR Nagar,Medium - Flood Vulnerable,Malagala main road to Vrishabhavathi Valley,102.0,Bengaluru,835.6652221679688,0.02227783203125,1053.4,7208.7
+Talakaveri layout,103,12.9663889997484,77.6827779996137,,Vijnana Nagar,81,Mahadevapura,Medium - Flood Vulnerable,Talakaveri layout,103.0,Bengaluru,877.6913452148438,1.0269775390625,9845.1,9714.5
+Vrishabhavthi main valley near Cholurapalya,104,12.9684050002546,77.5496969995646,,Hosahalli,124,South,Medium - Flood Vulnerable,Vrishabhavthi main valley near Cholurapalya,104.0,Bengaluru,861.8922119140625,2.215576171875,2612.3,4198.7
+Doddenakundi near Gururaja layout,105,12.969065999681,77.6921780002252,,Doddanekkundi,85,Mahadevapura,Medium - Flood Vulnerable,Doddenakundi near Gururaja layout,105.0,Bengaluru,878.7919311523438,0.48272705078125,10832.8,10771.2
+Nellurahalli,106,12.9692999997563,77.7366859995484,,Hagadur,84,Mahadevapura,Medium - Flood Vulnerable,Nellurahalli,106.0,Bengaluru,881.2674560546875,-2.09051513671875,15718.2,15814.2
+Magrath road and brigade road junction,107,12.9706109999042,77.609667000206,,Shantala Nagar,111,East,Medium - Flood Vulnerable,Magrath road and brigade road junction,107.0,Bengaluru,899.0164794921875,2.0787353515625,3442.9,1637.4
+Cambridge layout near Jogupalya,108,12.9708330001648,77.6336109997223,,Jogupalya,89,East,Medium - Flood Vulnerable,Cambridge layout near Jogupalya,108.0,Bengaluru,890.3043212890625,-1.39605712890625,4924.5,4175.1
+"Kalyannagar, Moodalapalya",109,12.9711689997559,77.5186560004364,,Mudalapalya,127,West,Medium - Flood Vulnerable,"Kalyannagar, Moodalapalya",109.0,Bengaluru,834.1627807617188,5.82965087890625,937.7,7030.3
+Jogupalya in Ulsoor,110,12.9716670001861,77.6333329999603,,Jogupalya,89,East,Medium - Flood Vulnerable,Jogupalya in Ulsoor,110.0,Bengaluru,887.0606079101562,2.46826171875,4887.5,4139.9
+"Kempapura Agrahara Secondary Drain, Magadi road",111,12.9722480000324,77.5541089999492,,Kempapura,122,South,Medium - Flood Vulnerable,"Kempapura Agrahara Secondary Drain, Magadi road",111.0,Bengaluru,867.964111328125,0.12872314453125,3118.4,3717.0
+K P Agrahara 7th Cross  Road,112,12.972618999646,77.5628830003884,,Cottonpete,120,West,Medium - Flood Vulnerable,K P Agrahara 7th Cross  Road,112.0,Bengaluru,885.0833740234375,0.19921875,4114.5,2742.0
+"Manuvana, Pipeline road",113,12.9737299998207,77.5466510000851,,Vijayanagar,123,South,Medium - Flood Vulnerable,"Manuvana, Pipeline road",113.0,Bengaluru,870.7882690429688,-1.62188720703125,2276.9,4470.7
+Gopalpura area,114,12.9752170001849,77.5604169997079,,Binnypete,121,West,Medium - Flood Vulnerable,Gopalpura area,114.0,Bengaluru,889.1759643554688,-0.5560302734375,3838.8,3029.4
+Netaji Nagara in  KP Agrahara,116,12.9756190003332,77.5627040001008,,Okalipuram,96,West,Medium - Flood Vulnerable,Netaji Nagara in  KP Agrahara,116.0,Bengaluru,894.3821411132812,2.63397216796875,4098.8,2779.9
+Binnymill Road  near Belimath,117,12.9765969995814,77.5673469998796,,Subhash Nagar,95,West,Medium - Flood Vulnerable,Binnymill Road  near Belimath,117.0,Bengaluru,902.0872802734375,-1.54058837890625,4626.9,2282.0
+MV garden & Murphy market,118,12.9783330001697,77.6272219997728,,Halsoor,90,East,Medium - Flood Vulnerable,MV garden & Murphy market,118.0,Bengaluru,892.43115234375,-1.3056640625,4278.8,3426.7
+Pattandur agrahara,119,12.9788889998589,77.7337530001081,,Garudachar Palya,82,Mahadevapura,Medium - Flood Vulnerable,Pattandur agrahara,119.0,Bengaluru,882.722900390625,0.60089111328125,15344.1,15469.0
+Nagamma nagara Near Binny mill road,120,12.9799999996435,77.5697720002867,,Subhash Nagar,95,West,Medium - Flood Vulnerable,Nagamma nagara Near Binny mill road,120.0,Bengaluru,904.0294189453125,-1.0628662109375,4750.2,2055.6
+"Gandi Statue, Oklipuram.",121,12.9834499997698,77.5655249998615,,Okalipuram,96,West,Medium - Flood Vulnerable,"Gandi Statue, Oklipuram.",121.0,Bengaluru,889.5004272460938,1.567138671875,4435.6,2534.2
+"Rajajinagar  Industrial  Area ,1st Cross Road",122,12.9841170002625,77.5460639998798,,Dr. Rajkumar,106,West,Medium - Flood Vulnerable,"Rajajinagar  Industrial  Area ,1st Cross Road",122.0,Bengaluru,890.4180297851562,1.257568359375,2253.5,4330.0
+Broadway road junction,123,12.9863889998184,77.6041670001918,,Shivaji Nagar,92,East,Medium - Flood Vulnerable,Broadway road junction,123.0,Bengaluru,907.3843994140625,-1.598388671875,2946.7,904.8
+Armstrong road junction in Shivajinagar,124,12.9863890001152,77.6102780001299,,Bharathi Nagar,91,East,Medium - Flood Vulnerable,Armstrong road junction in Shivajinagar,124.0,Bengaluru,903.4513549804688,-0.49859619140625,3095.5,1519.9
+Herohalli lake inlet Handrahalli main road,125,12.9870139997285,77.4895020004309,,Herohalli,72,RR Nagar,Medium - Flood Vulnerable,Herohalli lake inlet Handrahalli main road,125.0,Bengaluru,885.6005249023438,-1.64263916015625,3518.2,9933.1
+"Sri Rammandir, Gubbanna Industrial Estate",126,12.987563999594,77.5592970002844,,Sri Ramamandir,108,West,Medium - Flood Vulnerable,"Sri Rammandir, Gubbanna Industrial Estate",126.0,Bengaluru,901.0398559570312,0.40545654296875,3747.2,3234.9
+Shivaganga layout,127,12.9888890003729,77.6902780000745,,Vijnana Nagar,81,Mahadevapura,Medium - Flood Vulnerable,Shivaganga layout,127.0,Bengaluru,887.4055786132812,-1.66107177734375,10486.1,10523.3
+Pai Layout,128,12.990277999831,77.6683329996398,,A Narayanapura,56,Mahadevapura,Medium - Flood Vulnerable,Pai Layout,128.0,Bengaluru,892.2694091796875,-1.040283203125,8104.6,8031.1
+Netaji ground & Saneguruvanalli,129,12.990871999651,77.5440499997635,,Basaveshwaranagar,100,West,Medium - Flood Vulnerable,Netaji ground & Saneguruvanalli,129.0,Bengaluru,896.6063842773438,-0.41217041015625,2078.3,4381.0
+Near summanahalli bridge (up stream),130,12.9912430000379,77.5214369999444,,Vrisabhavathi Nagar,102,West,Medium - Flood Vulnerable,Near summanahalli bridge (up stream),130.0,Bengaluru,851.3844604492188,3.88031005859375,907.9,6520.5
+Near Mantri Mall bridge,131,12.9913279999354,77.5705640000386,,Subhash Nagar,95,West,Medium - Flood Vulnerable,Near Mantri Mall bridge,131.0,Bengaluru,896.9906005859375,3.37890625,4504.1,2105.0
+Hoodi,132,12.9920149996462,77.7181370002738,,Garudachar Palya,82,Mahadevapura,Medium - Flood Vulnerable,Hoodi,132.0,Bengaluru,896.1818237304688,-2.79583740234375,13542.5,13683.8
+Prakashnagar Near Mudalayar Choultry,133,12.9934829997549,77.557166999634,,Prakash Nagar,98,West,Medium - Flood Vulnerable,Prakashnagar Near Mudalayar Choultry,133.0,Bengaluru,896.9373168945312,-1.93743896484375,3535.5,3364.5
+Railway parallel road Sadanadanagar,134,12.9947220001824,77.6588889998819,,Benniganahalli,50,East,Medium - Flood Vulnerable,Railway parallel road Sadanadanagar,134.0,Bengaluru,899.3478393554688,2.75787353515625,7066.8,6953.7
+Maheshwari nagar,135,12.9949200004422,77.6928709998418,,Garudachar Palya,82,Mahadevapura,Medium - Flood Vulnerable,Maheshwari nagar,135.0,Bengaluru,906.1697387695312,-2.65191650390625,10731.8,10812.2
+"Link Road, Malleshwaram",136,12.9960140000966,77.5733829999703,,Dattatreya Temple,77,West,Medium - Flood Vulnerable,"Link Road, Malleshwaram",136.0,Bengaluru,902.53173828125,0.4901123046875,4183.7,1911.1
+Syndicate Layout beside park,137,12.9964130000207,77.4881040000855,,Herohalli,72,RR Nagar,Medium - Flood Vulnerable,Syndicate Layout beside park,137.0,Bengaluru,904.4719848632812,0.63543701171875,3513.4,10017.7
+"Guttahalli Circle, Malleshwaram",138,12.9974140000488,77.5780420000429,,Dattatreya Temple,77,West,Medium - Flood Vulnerable,"Guttahalli Circle, Malleshwaram",138.0,Bengaluru,913.3939819335938,-0.61431884765625,3769.9,1568.3
+Near by 2nd Cross Ring Road,139,12.9976689998968,77.5731080003203,,Dattatreya Temple,77,West,Medium - Flood Vulnerable,Near by 2nd Cross Ring Road,139.0,Bengaluru,908.0244140625,-0.3118896484375,4181.8,1961.1
+Pillappanakatte valley (KTG Roads to DWCC),140,12.998219999936,77.5167400001607,,Kottegepalya,73,Dasarahalli,Medium - Flood Vulnerable,Pillappanakatte valley (KTG Roads to DWCC),140.0,Bengaluru,879.5223388671875,2.0445556640625,1419.7,6932.5
+1st main road bridge down stream,141,13.0010000003161,77.5278780003759,,Shankar Matt,75,West,Medium - Flood Vulnerable,1st main road bridge down stream,141.0,Bengaluru,858.1383666992188,3.970458984375,927.2,5759.5
+Lavakushanagara to Vrishabhavathi Valley,142,13.0015319999151,77.5164540000044,,Rajagopal Nagar,70,Dasarahalli,Medium - Flood Vulnerable,Lavakushanagara to Vrishabhavathi Valley,142.0,Bengaluru,891.0576171875,0.11846923828125,1495.2,6930.7
+Jai Maruthi nagar and Nandini layout bridge ( up and down stream),143,13.0017559998102,77.5325529996695,,Shankar Matt,75,West,Medium - Flood Vulnerable,Jai Maruthi nagar and Nandini layout bridge ( up and down stream),143.0,Bengaluru,893.4661254882812,3.13092041015625,1146.2,5285.4
+Munikrishnappa layout area of Kaveripura,144,13.0033059997124,77.5636110003156,,Kadu Malleshwar,65,West,Medium - Flood Vulnerable,Munikrishnappa layout area of Kaveripura,144.0,Bengaluru,922.37158203125,3.230224609375,4302.8,2818.6
+Sandeep bar,145,13.0035669996389,77.5290469997468,,Shankar Matt,75,West,Medium - Flood Vulnerable,Sandeep bar,145.0,Bengaluru,860.3718872070312,3.99212646484375,1015.6,5612.6
+Kemegowda bridge,146,13.0041169998666,77.5294920002743,,Laggere,69,West,Medium - Flood Vulnerable,Kemegowda bridge,146.0,Bengaluru,862.1539916992188,2.21002197265625,1042.7,5561.5
+17th and 19th main in Kamalanagar,147,13.0041750002618,77.5293170001005,,Laggere,69,West,Medium - Flood Vulnerable,17th and 19th main in Kamalanagar,147.0,Bengaluru,862.1539916992188,2.21002197265625,1038.2,5578.5
+Laggere 40-vent Bridge,148,13.0044060003846,77.5290939999229,,Laggere,69,West,Medium - Flood Vulnerable,Laggere 40-vent Bridge,148.0,Bengaluru,864.624267578125,-0.0689697265625,1036.9,5598.3
+Nandini Layout Junction,149,13.0058639995654,77.5300419997567,,Nandini Layout,43,West,Medium - Flood Vulnerable,Nandini Layout Junction,149.0,Bengaluru,861.334716796875,5.7115478515625,1103.3,5486.2
+RR layout & Ambedkar Nagar,150,13.0066670000632,77.6722220004205,,Vijnanapura,51,Mahadevapura,Medium - Flood Vulnerable,RR layout & Ambedkar Nagar,150.0,Bengaluru,899.7748413085938,1.04339599609375,8396.0,8460.9
+Devasandra (Nethravathi Badavane),151,13.0066669998917,77.6963890001064,,Devasandra,55,Mahadevapura,Medium - Flood Vulnerable,Devasandra (Nethravathi Badavane),151.0,Bengaluru,883.81591796875,1.0367431640625,11052.6,11207.0
+Kalyananagar,152,13.0088889996928,77.6369440003274,,Kammanahalli,28,East,Medium - Flood Vulnerable,Kalyananagar,152.0,Bengaluru,907.0706787109375,0.960693359375,4677.8,4451.8
+Near ward office ( circular road),153,13.0095110001703,77.5355280001312,,Nandini Layout,43,West,Medium - Flood Vulnerable,Near ward office ( circular road),153.0,Bengaluru,871.7799682617188,5.76580810546875,1505.9,4897.3
+ITI Layout,156,13.0105559999868,77.6802779998802,,Vijnanapura,51,Mahadevapura,Medium - Flood Vulnerable,ITI Layout,156.0,Bengaluru,892.0222778320312,0.43682861328125,9251.5,9376.3
+Ambedkar Nagar near Ramamurthy Nagar,157,13.0108329998322,77.6813890003321,,K R Puram,52,Mahadevapura,Medium - Flood Vulnerable,Ambedkar Nagar near Ramamurthy Nagar,157.0,Bengaluru,889.7344970703125,2.2135009765625,9372.0,9502.6
+Down stream of Aggere bridge (Sakamma badavane),158,13.0109529999659,77.5280640003205,,Nandini Layout,43,West,Medium - Flood Vulnerable,Down stream of Aggere bridge (Sakamma badavane),158.0,Bengaluru,882.513671875,-1.267333984375,1172.3,5631.0
+Koudenahalli (Ramamurthy Nagar main road),159,13.0113890001174,77.6791670000031,,Vijnanapura,51,Mahadevapura,Medium - Flood Vulnerable,Koudenahalli (Ramamurthy Nagar main road),159.0,Bengaluru,896.467041015625,-3.547119140625,9124.2,9250.2
+Government School & Durgalamma Temple,160,13.0126399999882,77.5117799998828,,Rajagopal Nagar,70,Dasarahalli,Medium - Flood Vulnerable,Government School & Durgalamma Temple,160.0,Bengaluru,917.6971435546875,-2.037353515625,1543.0,7330.4
+NRI layout,161,13.0127779998621,77.6788889999928,,Rammurthynagar,26,Mahadevapura,Medium - Flood Vulnerable,NRI layout,161.0,Bengaluru,894.03466796875,0.3411865234375,9085.1,9219.0
+Near Yashavanthpur TTMC,162,13.0128949999045,77.5613889997101,,Malleshwaram,45,West,Medium - Flood Vulnerable,Near Yashavanthpur TTMC,162.0,Bengaluru,937.6846313476562,0.88494873046875,4120.0,2712.3
+Hoysala nagar in Hormavu,163,13.0186110004055,77.6655560003485,,Horamavu,25,Mahadevapura,Medium - Flood Vulnerable,Hoysala nagar in Hormavu,163.0,Bengaluru,903.7438354492188,2.10943603515625,7587.2,7707.2
+HRBR Lyt,164,13.0188889999146,77.6347219997556,,Kacharakanahalli,29,East,Medium - Flood Vulnerable,HRBR Lyt,164.0,Bengaluru,912.5221557617188,-0.864013671875,4337.3,4206.9
+Jala Dharshani Layout of Hebbal,165,13.0247220002418,77.5824999999099,,Ganganagar,20,East,Medium - Flood Vulnerable,Jala Dharshani Layout of Hebbal,165.0,Bengaluru,935.8310546875,-5.5732421875,2941.7,1780.9
+Vasanthappa block  Hebbal,166,13.0297769996971,77.5846359999877,,Ganganagar,20,East,Medium - Flood Vulnerable,Vasanthappa block  Hebbal,166.0,Bengaluru,924.8486328125,2.87615966796875,2680.6,1581.4
+Peenya industrial  area 3rd phase 1st  main road,167,13.0330969996944,77.5201420002763,,HMT,38,RR Nagar,Medium - Flood Vulnerable,Peenya industrial  area 3rd phase 1st  main road,167.0,Bengaluru,904.9951171875,0.70245361328125,1238.1,6269.9
+Bhavani nagara Doddabidarakallu,168,13.033173000101,77.4905820000948,,Dodda Bidarakallu,40,RR Nagar,Medium - Flood Vulnerable,Bhavani nagara Doddabidarakallu,168.0,Bengaluru,886.7045288085938,-0.67352294921875,2846.8,9527.6
+A Block of  Hebbal,169,13.0333329999155,77.5902780004546,,Hebbala,21,East,Medium - Flood Vulnerable,A Block of  Hebbal,169.0,Bengaluru,916.7825317382812,0.75164794921875,2195.1,1046.3
+Low Laying areas of Chamundi nagar of Hebbal,170,13.0333329997996,77.6002779999901,,Hebbala,21,East,Medium - Flood Vulnerable,Low Laying areas of Chamundi nagar of Hebbal,170.0,Bengaluru,895.2826538085938,2.44207763671875,1791.0,670.4
+Sun Rise colony of Hebbal,171,13.0355560000782,77.5972219997212,,Hebbala,21,East,Medium - Flood Vulnerable,Sun Rise colony of Hebbal,171.0,Bengaluru,902.3558349609375,0.364501953125,1798.6,664.3
+Richi's Garden,172,13.0366669997307,77.6811109998455,,Rammurthynagar,26,Mahadevapura,Medium - Flood Vulnerable,Richi's Garden,172.0,Bengaluru,891.5575561523438,-0.54840087890625,9204.9,9495.6
+Andanappa layout Doddabidarakallu,173,13.0366980002346,77.4871170004473,,Dodda Bidarakallu,40,RR Nagar,Medium - Flood Vulnerable,Andanappa layout Doddabidarakallu,173.0,Bengaluru,870.2074584960938,-1.693115234375,3191.3,9897.8
+Near bescom office Mattikere,174,13.0367360000285,77.55670599993,,J P Park,17,West,Medium - Flood Vulnerable,Near bescom office Mattikere,174.0,Bengaluru,907.2153930664062,0.06109619140625,3849.8,2562.4
+HBR Layout,175,13.0391669999123,77.6380559998534,,HBR Layout,24,East,Medium - Flood Vulnerable,HBR Layout,175.0,Bengaluru,882.5167236328125,-0.884033203125,4466.5,4638.9
+Near Jalahalli Metro station,176,13.0397289999055,77.5199260002574,,HMT,38,RR Nagar,Medium - Flood Vulnerable,Near Jalahalli Metro station,176.0,Bengaluru,901.6361694335938,0.79119873046875,1092.3,6246.2
+Veerannapalya,177,13.0411110003888,77.61222199988,,Nagavara,23,East,Medium - Flood Vulnerable,Veerannapalya,177.0,Bengaluru,894.6923217773438,-0.6114501953125,2007.0,1825.1
+Shambhavinagar,178,13.0413700000185,77.4780799999728,,Dodda Bidarakallu,40,RR Nagar,Medium - Flood Vulnerable,Shambhavinagar,178.0,Bengaluru,865.1879272460938,1.44329833984375,4160.7,10891.2
+Veerannapalya drain near Manpho convention center,179,13.0424999996035,77.6155559996975,,Thanisandra,6,Yelahanka,Medium - Flood Vulnerable,Veerannapalya drain near Manpho convention center,179.0,Bengaluru,886.0316162109375,1.02783203125,2233.2,2184.9
+Near Shani mahathma temple beside Hebbal Flyover,180,13.0425000003776,77.5913889998385,,Byatarayanapura,7,East,Medium - Flood Vulnerable,Near Shani mahathma temple beside Hebbal Flyover,180.0,Bengaluru,897.5321655273438,-1.37542724609375,1939.7,1103.4
+Vaddera Palya (Railway track),181,13.0427780001412,77.6447219998583,,Horamavu,25,Mahadevapura,Medium - Flood Vulnerable,Vaddera Palya (Railway track),181.0,Bengaluru,878.505615234375,1.092529296875,5151.2,5400.8
+"Kariyannapalya outer ring road, near Varun motors",182,13.0430560002637,77.5988889997057,,Byatarayanapura,7,Yelahanka,Medium - Flood Vulnerable,"Kariyannapalya outer ring road, near Varun motors",182.0,Bengaluru,889.401611328125,0.81719970703125,1576.6,853.9
+Nanda gokula,183,13.0436110002171,77.6280559999516,,HBR Layout,24,East,Medium - Flood Vulnerable,Nanda gokula,183.0,Bengaluru,880.9334716796875,-0.22406005859375,3384.8,3546.7
+Kariyannapalya Bridge over flowed ORR,184,13.0436109999325,77.6002780002857,,Byatarayanapura,7,Yelahanka,Medium - Flood Vulnerable,Kariyannapalya Bridge over flowed ORR,184.0,Bengaluru,888.630615234375,1.50213623046875,1541.0,903.9
+Upstreams of Devinagar (junction of Ring road and railway track)  of Hebbal,185,13.0466670000846,77.5708330003102,,Radhakrishna Temple,18,East,Medium - Flood Vulnerable,Upstreams of Devinagar (junction of Ring road and railway track)  of Hebbal,185.0,Bengaluru,897.9493408203125,1.119384765625,3780.0,1574.4
+Gundappa Layout & Belmar Layout,186,13.0468099997455,77.500740000131,,Chokkasandra,39,Dasarahalli,Medium - Flood Vulnerable,Gundappa Layout & Belmar Layout,186.0,Bengaluru,888.4197998046875,2.7100830078125,1651.2,8329.6
+"Manyata tech park, MS Ramaiah north city To element mall",187,13.0472219998923,77.6236110002089,,Thanisandra,6,Yelahanka,Medium - Flood Vulnerable,"Manyata tech park, MS Ramaiah north city To element mall",187.0,Bengaluru,882.00634765625,-0.0960693359375,2898.6,3084.9
+From Esteem mall beside Dhobi Ghat to Yogesh nagar bridge,188,13.0472220002583,77.5933330000545,,Byatarayanapura,7,Yelahanka,Medium - Flood Vulnerable,From Esteem mall beside Dhobi Ghat to Yogesh nagar bridge,188.0,Bengaluru,892.1973876953125,1.16595458984375,1719.3,1072.6
+TATA nagar 8th cross,189,13.0550000002269,77.5716669996158,,Kodigehalli,8,Yelahanka,Medium - Flood Vulnerable,TATA nagar 8th cross,189.0,Bengaluru,900.0042724609375,-0.7105712890625,3617.0,1361.1
+Near Rachanahalli lake inlet,190,13.0577779997751,77.6147219998168,,Thanisandra,6,Yelahanka,Medium - Flood Vulnerable,Near Rachanahalli lake inlet,190.0,Bengaluru,885.5587768554688,0.11505126953125,1915.4,2271.1
+"Aaimatha layout, Mallasandra",191,13.0606799996662,77.5117799995436,,Shettihalli,12,Dasarahalli,Medium - Flood Vulnerable,"Aaimatha layout, Mallasandra",191.0,Bengaluru,894.90625,-0.24072265625,422.3,7033.6
+MEI layout,192,13.0608700000336,77.5011599998644,,Bagalakunte,14,Dasarahalli,Medium - Flood Vulnerable,MEI layout,192.0,Bengaluru,887.6563720703125,-2.0323486328125,1494.1,8224.7
+Kammagondanahalli near MNTI Polytechnic,193,13.0640699996863,77.5347100003529,,Kuvempu Nagar,11,Dasarahalli,Medium - Flood Vulnerable,Kammagondanahalli near MNTI Polytechnic,193.0,Bengaluru,911.672607421875,-1.99859619140625,2372.6,4467.0
+Shettihalli & Chikkasandra Village,194,13.0663400000601,77.5117800000453,,Shettihalli,12,Dasarahalli,Medium - Flood Vulnerable,Shettihalli & Chikkasandra Village,194.0,Bengaluru,875.9712524414062,1.90484619140625,320.3,7010.8
+Siddeswara Layout,195,13.0672400001178,77.5006499998342,,Bagalakunte,14,Dasarahalli,Medium - Flood Vulnerable,Siddeswara Layout,195.0,Bengaluru,895.769287109375,-0.999755859375,1524.3,8260.5
+Thindlu  to Doddabommasandra tank,197,13.0691669998851,77.5627780001287,,Vidyaranyapura,9,Yelahanka,Medium - Flood Vulnerable,Thindlu  to Doddabommasandra tank,197.0,Bengaluru,906.4765625,-2.39495849609375,4495.0,1515.1
+LBSnagar Yelahanka,198,13.0925000001134,77.5936109999906,,Yelahanka Satellite Town,4,Yelahanka,Medium - Flood Vulnerable,LBSnagar Yelahanka,198.0,Bengaluru,901.2117309570312,-0.39398193359375,959.7,2106.0
+Kogilu cross behind Udupi Grand hotel,199,13.1030559999236,77.6011110002963,,Kempegowda,1,Yelahanka,Medium - Flood Vulnerable,Kogilu cross behind Udupi Grand hotel,199.0,Bengaluru,892.6675415039062,0.50518798828125,94.6,2340.2
+Kondappa layout,200,13.1102779998028,77.5933329998893,,Kempegowda,1,Yelahanka,Medium - Flood Vulnerable,Kondappa layout,200.0,Bengaluru,895.483154296875,-0.45452880859375,933.2,2343.2
+"Gurudarshan Layout,Near Doddabommasandra",1,13.0715371271425,77.5593241390377,,Vidyaranyapura,9,Yelahanka,Watch - Low Lying,,,Bengaluru,914.8257446289062,-5.97198486328125,4552.6,1795.3
+Devi Nagara,2,13.0520729036575,77.5730246337936,,Kodigehalli,8,Yelahanka,Watch - Low Lying,,,Bengaluru,894.84619140625,1.1844482421875,3499.3,1427.8
+JRD Tata Nagar,3,13.0552790788261,77.573363637155,,Kodigehalli,8,Yelahanka,Watch - Low Lying,,,Bengaluru,901.9984130859375,-2.441162109375,3434.3,1350.9
+"Bhadrappa Layout, Nagashettihalli",4,13.0486685553505,77.5739608091609,,Kodigehalli,8,Yelahanka,Watch - Low Lying,,,Bengaluru,898.8192749023438,0.60406494140625,3434.4,1517.2
+Someshwara Nagar,5,13.0923268027641,77.5792967997007,,Kodigehalli,8,Yelahanka,Watch - Low Lying,,,Bengaluru,912.1902465820312,0.5992431640625,2547.5,868.9
+EWS working colony 3rd stage,6,13.0935430976927,77.5824405738244,,Yelahanka Satellite Town,4,Yelahanka,Watch - Low Lying,,,Bengaluru,910.3536376953125,0.0836181640625,2189.5,1179.7
+"Attur, Near Dairy Circle",7,13.107284706071,77.5689946485051,,Vidyaranyapura,9,Yelahanka,Watch - Low Lying,,,Bengaluru,905.7460327148438,0.13323974609375,3694.9,430.0
+"Balaji Layout, Near Tata Nagar",8,13.05400991038,77.576471832231,,Kodigehalli,8,Yelahanka,Watch - Low Lying,,,Bengaluru,895.846435546875,1.4854736328125,3120.5,1444.3
+"Shankrappa Layout,MAruthi nagar",9,13.1036621250704,77.6051141303453,,Kempegowda,1,Yelahanka,Watch - Low Lying,,,Bengaluru,898.7432861328125,-2.4508056640625,416.2,2468.9
+Kempapura,10,13.0484853586708,77.6048096524019,,Byatarayanapura,7,Yelahanka,Watch - Low Lying,,,Bengaluru,904.230712890625,-4.4964599609375,1464.5,1262.4
+Mariyanna Palya,11,13.0513188409369,77.6153719042868,,Thanisandra,6,Yelahanka,Watch - Low Lying,,,Bengaluru,886.6050415039062,0.72259521484375,2072.5,2256.9
+"Telecom layout,Ashwathnagar",12,13.0558438602303,77.6346562236285,,HBR Layout,24,East,Watch - Low Lying,,,Bengaluru,901.0645141601562,-2.21978759765625,3964.9,4348.0
+Sanguruvanahalli,13,12.9908666662383,77.5408666666729,,Basaveshwaranagar,100,West,Watch - Low Lying,,,Bengaluru,902.7697143554688,0.92962646484375,1739.6,4656.8
+"8TH CROSS 6TH BLOCK SANKARAPPA GARDEN ,RAJAJINAGAR",14,12.9813991521908,77.5525326297742,,Kempapura,122,South,Watch - Low Lying,,,Bengaluru,887.1995239257812,1.73492431640625,2964.3,3904.5
+BHAKSHI GARDEN,15,12.9684298800879,77.566054909962,,Chalavadipalya,138,West,Watch - Low Lying,,,Bengaluru,891.91552734375,-0.5535888671875,4470.7,2367.4
+SANJEEVAPPA GARDEN,16,13.0282233491054,77.5588053181909,,J P Park,17,West,Watch - Low Lying,,,Bengaluru,922.1731567382812,1.22210693359375,3974.6,2559.1
+"NAGANNA NAGAR,NEAR BINNIY MILL ROAD",17,12.9670968958218,77.5687506218599,,Chamrajpet,140,West,Watch - Low Lying,,,Bengaluru,895.8335571289062,1.07000732421875,4776.3,2062.1
+KANTEERAVA NAGARA,18,13.0196048115791,77.5415463996097,,Nandini Layout,43,West,Watch - Low Lying,,,Bengaluru,902.4144897460938,-1.19061279296875,2172.9,4183.7
+KAMALANAGAR,19,13.0226867408992,77.5578611429665,,J P Park,17,West,Watch - Low Lying,,,Bengaluru,920.8654174804688,1.07244873046875,3822.9,2732.1
+12th  cross gubbanalayout industrial area,20,12.9787048562282,77.5555462012644,,Kempapura,122,South,Watch - Low Lying,,,Bengaluru,866.266845703125,1.90869140625,3295.4,3588.0
+SARVABHOUMA NAGAR-WARD NO 131 NAYANDHALLI,21,12.9507786914149,77.5263786003369,,Nayandahalli,131,West,Watch - Low Lying,,,Bengaluru,844.3322143554688,-1.49835205078125,318.0,6562.1
+"14TH CROSS P&T COLONY,CHOLARPALYA",22,12.9913230396652,77.5477410304143,,Dr. Rajkumar,106,West,Watch - Low Lying,,,Bengaluru,908.1578369140625,-1.79876708984375,2482.2,4070.4
+"1ST MAIN 8TH CROSS N.R.GARDEN,CHOLARPALYA",23,12.9929410729399,77.5435531792751,,Basaveshwaranagar,100,West,Watch - Low Lying,,,Bengaluru,905.2462768554688,0.24554443359375,2042.3,4389.9
+MUDALPALYA,24,13.014326605879,77.5313868890026,,Nandini Layout,43,West,Watch - Low Lying,,,Bengaluru,905.8043823242188,-1.09710693359375,1352.7,5255.3
+"METRO LAYOUT-WARD NO 131,NEAR NAYANDHALLI",25,12.9654374195325,77.530223812323,,Deepanjali Nagar,158,South,Watch - Low Lying,,,Bengaluru,887.919189453125,-2.441162109375,398.4,5996.6
+bismillanagar,26,12.9269520831511,77.6031109926665,,Suddgunte Palya,152,South,Watch - Low Lying,,,Bengaluru,894.3142700195312,0.75311279296875,4385.9,1964.9
+rudrappa garden,27,12.9563239937434,77.5475717608872,,Hosahalli,124,South,Watch - Low Lying,,,Bengaluru,866.3129272460938,1.361572265625,2374.8,4411.7
+samrudhinagar,28,12.9526248968046,77.5468931526243,,Bapuji Nagar,134,South,Watch - Low Lying,,,Bengaluru,853.7600708007812,-0.96185302734375,2306.7,4484.6
+silkboardjunction,29,12.8966741990632,77.5598718344172,,Hanumanth Nagar,155,South,Watch - Low Lying,,,Bengaluru,888.2933349609375,0.13909912109375,4108.7,3240.6
+SOMESHWARA COLONY NEAR SILK BOARD JUNCTION,31,12.9155182467913,77.6159962568356,,BTM Layout,176,South,Watch - Low Lying,,,Bengaluru,888.4642944335938,1.98248291015625,4941.4,3071.4
+"MARUTHI NAGAR, SANKRAPPA LAYOUT",32,12.9178430901315,77.628961332382,,Bommanahalli,175,Bommanahalli,Watch - Low Lying,,,Bengaluru,886.8070678710938,-1.28973388671875,5558.3,4177.2
+"VENKATAREDDY NAGAR,SIDDAPURA",33,12.9487522566802,77.5965047621556,,Shanthi Nagar,117,East,Watch - Low Lying,,,Bengaluru,895.4955444335938,0.53631591796875,3892.7,1159.4
+"VITTALA NAGAR , NEAR KEMPEGOWDANAGAR",34,12.9531080573237,77.5422852024616,,Bapuji Nagar,134,South,Watch - Low Lying,,,Bengaluru,839.83642578125,1.6903076171875,1785.8,5008.5
+"MARUTHI NAGARA ,NEAR BAPUJI NAGARA",35,12.9554968119099,77.538395591297,,Gali Anjanaya Temple,157,South,Watch - Low Lying,,,Bengaluru,845.837158203125,-1.26416015625,1339.8,5443.3
+"RANGANATHA LAYOUT,BHEL CIRCLE",36,12.9475113405221,77.5353843832805,,Deepanjali Nagar,158,South,Watch - Low Lying,,,Bengaluru,842.6090087890625,-2.79827880859375,1059.2,5790.2
+PWD QUARTERS NEAR WISLSON GARDEN,37,12.9485943903588,77.5979684702579,,Shanthi Nagar,117,East,Watch - Low Lying,,,Bengaluru,896.1950073242188,1.90216064453125,3875.5,1325.3
+ASHWINI LAYOUT,38,12.9405389984356,77.6291898267498,,Ejipura,148,South,Watch - Low Lying,,,Bengaluru,886.2428588867188,0.32989501953125,5125.7,3936.2
+EJIPURA,39,12.9431092534146,77.6272964099633,,Koramangala,151,South,Watch - Low Lying,,,Bengaluru,889.5996704101562,-3.178466796875,4946.1,3714.8
+LAKSHMAN RAO NAGARA,40,12.9490792579336,77.6146833451546,,Shantala Nagar,111,East,Watch - Low Lying,,,Bengaluru,881.5632934570312,0.85345458984375,4122.0,2407.1
+"Kengunta,Near Mallathalli",41,12.9592538035114,77.499259070136,,Herohalli,72,RR Nagar,Watch - Low Lying,,,Bengaluru,848.1820068359375,0.1964111328125,3126.2,9137.5
+Sri Hari layout,42,12.9574379990271,77.4941712244285,,Herohalli,72,RR Nagar,Watch - Low Lying,,,Bengaluru,838.8873291015625,-1.21612548828125,3656.7,9686.5
+Near Vidyanikethan School,43,12.9560321588592,77.4886975317529,,Ullalu,130,RR Nagar,Watch - Low Lying,,,Bengaluru,833.2343139648438,-0.48516845703125,4094.3,10276.0
+"Vinayaka Layout,Near Nagarabhavi",44,12.9647878349789,77.5148894417433,,Nagarbhavi,128,West,Watch - Low Lying,,,Bengaluru,854.6104125976562,0.02362060546875,1347.7,7481.2
+Bandemata-Near Kengeri,45,12.9131382566425,77.4885216619697,,Ullalu,130,RR Nagar,Watch - Low Lying,,,Bengaluru,788.346923828125,-1.41534423828125,4519.2,10727.2
+"Janapriya Apartments,Near Rajarajeshwari Temple",46,12.9276328453853,77.5089051560258,,Hemmigepura,198,RR Nagar,Watch - Low Lying,,,Bengaluru,804.6668090820312,3.32452392578125,2212.2,8528.0
+Kenchenahalli,47,12.9304723356581,77.5094453240125,,Hemmigepura,198,RR Nagar,Watch - Low Lying,,,Bengaluru,805.7330322265625,-0.290771484375,2128.4,8439.1
+"Shivanna Layout,Near Halagevaddarahalli",48,12.9204643601057,77.5190201065997,,Rajarajeshwari Nagar,160,RR Nagar,Watch - Low Lying,,,Bengaluru,823.7196655273438,-2.72613525390625,1376.4,7676.3
+BRINDAVAN NAGAR,49,13.0346251587191,77.5545798971634,,J P Park,17,West,Watch - Low Lying,,,Bengaluru,907.6804809570312,-0.15618896484375,3612.5,2773.8
+CHICKKABIDRIKAL,50,13.0445656358456,77.4905174317657,,Dodda Bidarakallu,40,RR Nagar,Watch - Low Lying,,,Bengaluru,882.0194091796875,-0.88818359375,2765.9,9483.1
+"ANJANA NAGARA ,NEAR ANJANEYA TEMPLE (WARD NO 72)",51,12.9886740252605,77.4819589559286,,Herohalli,72,RR Nagar,Watch - Low Lying,,,Bengaluru,878.3378295898438,0.29888916015625,4208.5,10741.9
+"BYRAVESHWARA NAGARA , HAGGANAHALLI",52,12.9893216008603,77.5042014204633,,Rajagopal Nagar,70,Dasarahalli,Watch - Low Lying,,,Bengaluru,906.9326171875,0.9185791015625,2372.5,8336.1
+"CHOWDESHWARINAGAR,RAJIV GANDHI CIRCLE ,LAGGERE",53,13.0097106932318,77.5269523740393,,Nandini Layout,43,West,Watch - Low Lying,,,Bengaluru,876.0292358398438,0.55511474609375,1132.4,5758.2
+KALIKA NAGARA MAIN ROAD (WARD NO 41),54,13.0099364369115,77.4919584197319,,Herohalli,72,RR Nagar,Watch - Low Lying,,,Bengaluru,896.88916015625,-1.3441162109375,2964.6,9506.1
+KOTTIGEPALYA,55,12.9859703230919,77.5120418872617,,Kottegepalya,73,Dasarahalli,Watch - Low Lying,,,Bengaluru,881.439697265625,0.702392578125,1759.1,7542.5
+RUKMINI NAGARA NEAR MAGADI ROAD (WARD NO 73),56,13.0415863390777,77.4938813384294,,Dodda Bidarakallu,40,RR Nagar,Watch - Low Lying,,,Bengaluru,871.3201904296875,2.1865234375,2423.1,9119.7
+SHIVANANDANAGARA,57,13.0067812943811,77.4951423539782,,Herohalli,72,RR Nagar,Watch - Low Lying,,,Bengaluru,908.1714477539062,-1.47833251953125,2713.1,9178.1
+KALLAPA LAYOUT NEAR BASAVANAGARA,58,12.9678401398011,77.68690014911,,Vijnana Nagar,81,Mahadevapura,Watch - Low Lying,,,Bengaluru,878.6593017578125,-1.5599365234375,10274.0,10176.9
+TALA KAVERI LAYOUT NEAR HAL AIRPORT,59,12.9604936418399,77.6862077155083,,Vijnana Nagar,81,Mahadevapura,Watch - Low Lying,,,Bengaluru,878.3804321289062,-0.70489501953125,10260.2,10117.6
+SJR DENTAL COLLEGE MAIN ROAD,60,12.948995700582,77.7030290587202,,Bellandur,150,Mahadevapura,Watch - Low Lying,,,Bengaluru,874.3800048828125,0.1790771484375,12156.0,12048.6
+GANDHIPURAM NEAR WHITE FIELD,61,12.9713155689837,77.7559353478791,,Hagadur,84,Mahadevapura,Watch - Low Lying,,,Bengaluru,874.2576293945312,3.54461669921875,17852.0,17995.1
+UDAYANAGARA NEAR A NARAYANPURA,62,12.9900814783436,77.6755986418536,,Vijnanapura,51,Mahadevapura,Watch - Low Lying,,,Bengaluru,907.714111328125,-1.1795654296875,8884.2,8855.8
+PAI LAYOUT,63,12.9914150366501,77.6688288350888,,A Narayanapura,56,Mahadevapura,Watch - Low Lying,,,Bengaluru,894.1613159179688,-0.8197021484375,8147.8,8085.9
+CHINAPPA LAYOUT,64,12.9853658544149,77.6855870790913,,Vijnana Nagar,81,Mahadevapura,Watch - Low Lying,,,Bengaluru,891.3975219726562,0.29595947265625,9999.4,9995.3
+GARUDACHARPLAYA BASAVANAGARA,65,12.9866177680058,77.7194865485595,,Garudachar Palya,82,Mahadevapura,Watch - Low Lying,,,Bengaluru,881.9730834960938,0.84967041015625,13719.8,13841.5
+PASTTANDUR AGRAHARA NEAR ITPL,66,12.9749466444273,77.7350766808123,,Garudachar Palya,82,Mahadevapura,Watch - Low Lying,,,Bengaluru,874.5,0.0,15510.8,15623.9
+SAI BABA ASHRAM KADUGODI,67,13.0015538942678,77.7541586165213,,Hagadur,84,Mahadevapura,Watch - Low Lying,,,Bengaluru,867.9869384765625,0.2882080078125,17532.2,17771.3
+PATTALAMMA LAYOUT NEAR KADUGODI,68,12.9988285462643,77.7590733023577,,Hagadur,84,Mahadevapura,Watch - Low Lying,,,Bengaluru,869.0849609375,-2.969482421875,18094.1,18330.4
+SIDDHARTHA LAYOUT KADUGODI,69,12.9970066317567,77.7631919179187,,Hagadur,84,Mahadevapura,Watch - Low Lying,,,Bengaluru,868.414794921875,1.09991455078125,18563.4,18798.9
+TRIVENI NAGAR NEAR KR PURAM,70,13.023151384561,77.7199022142409,,Garudachar Palya,82,Mahadevapura,Watch - Low Lying,,,Bengaluru,867.6382446289062,-0.186767578125,13605.9,13883.1
+"KRISHNANAGARA , NEAR CHIKKADEVSANDRA",71,13.0053442229902,77.7065480462501,,Doddanekkundi,85,Mahadevapura,Watch - Low Lying,,,Bengaluru,883.5477294921875,1.99261474609375,12187.6,12361.4
+VINAYAKA LAYOUT NEAR BASAVANAPURA MAIN ROAD,72,13.0142993398719,77.7066730094247,,Devasandra,55,Mahadevapura,Watch - Low Lying,,,Bengaluru,873.4445190429688,1.542236328125,12159.6,12376.2
+HOYSALANAGARA KR PURA,73,13.0172434237938,77.6659831346454,,Horamavu,25,Mahadevapura,Watch - Low Lying,,,Bengaluru,907.008056640625,2.35400390625,7643.1,7754.7
+RR LAYOUT  NEAR VIJNANAPURA,74,13.0115014743169,77.6758085923833,,Rammurthynagar,26,Mahadevapura,Watch - Low Lying,,,Bengaluru,899.3445434570312,-0.56439208984375,8755.0,8868.6
+DR AMBEDKAR NAGAR NEAR VIJNANAPURA,75,13.0151964152723,77.6866487764669,,K R Puram,52,Mahadevapura,Watch - Low Lying,,,Bengaluru,885.0811157226562,0.19891357421875,9927.6,10101.4
+"ABBAREDDY LAYOUT ,VIJNANA NAGARA",76,12.9803526268145,77.6808290469289,,Vijnana Nagar,81,Mahadevapura,Watch - Low Lying,,,Bengaluru,884.4993896484375,1.0916748046875,9522.9,9463.6
+"Vaddara palya, Near Hennur Bande",77,13.040109608308,77.6443741089786,,Horamavu,25,Mahadevapura,Watch - Low Lying,,,Bengaluru,880.2269287109375,0.5435791015625,5133.6,5352.0
+BHUVANESHWARI NAGARA WARD NO 15,78,13.0429792423788,77.5079819461216,,Shettihalli,12,Dasarahalli,Watch - Low Lying,,,Bengaluru,891.641357421875,0.0101318359375,1032.5,7542.4
+BAGALKUNTE( L NARSIMHAYA LAYOUT),79,13.0642508306955,77.5030166638335,,Bagalakunte,14,Dasarahalli,Watch - Low Lying,,,Bengaluru,897.2131958007812,0.24920654296875,1270.1,8003.8
+KEMPEGOWDANAGAR,80,13.0451117355453,77.5106455509689,,Shettihalli,12,Dasarahalli,Watch - Low Lying,,,Bengaluru,897.8758544921875,0.473876953125,816.8,7235.5
+NELEGADARANAHALLI,81,13.0336315289934,77.5021422802449,,Chokkasandra,39,Dasarahalli,Watch - Low Lying,,,Bengaluru,902.2903442382812,0.102294921875,1679.4,8240.9
+SHIVAPURA KERE NEAR NTTF,82,13.0260111585721,77.5058579547525,,Rajagopal Nagar,70,Dasarahalli,Watch - Low Lying,,,Bengaluru,897.9603271484375,1.99658203125,1508.5,7877.3
+SHAMPURA SLUM,84,13.0228208475321,77.6134973249953,,Nagavara,23,East,Watch - Low Lying,,,Bengaluru,895.895751953125,-0.33447265625,2454.5,1821.0
+BASAVANNA NAGARA NEAR KADUGODANAHALLI,85,13.0197394058802,77.619731194629,,Thanisandra,6,Yelahanka,Watch - Low Lying,,,Bengaluru,909.1483154296875,0.939453125,2961.1,2510.6
+"THAMMANA LAYOUT NEAR LINGARAJAPURA,",86,13.0099472299161,77.6287575718124,,Kacharakanahalli,29,East,Watch - Low Lying,,,Bengaluru,903.6780395507812,0.21490478515625,3890.3,3521.6
+MUNIREDDY PALYA,87,13.0070649025176,77.6010257257137,,Shivaji Nagar,92,East,Watch - Low Lying,,,Bengaluru,914.760009765625,2.00079345703125,2427.4,371.2
+CHINAPPA GARDEN,88,13.0029676087343,77.6025996341993,,Shivaji Nagar,92,East,Watch - Low Lying,,,Bengaluru,917.2674560546875,-0.308349609375,2529.7,564.7
+AMBEDKAR NAGAR NEAR BYAPPANAHALLI,89,12.9880986194854,77.6405022618689,,Kammanahalli,28,East,Watch - Low Lying,,,Bengaluru,903.1622924804688,-0.87054443359375,5288.5,4881.5
+"BANDAPPA COLONY , NEAR NEW BYAPPANAHALLI",90,12.9843178984092,77.6406788155904,,Jeevanbhima Nagar,88,East,Watch - Low Lying,,,Bengaluru,899.3179931640625,1.19024658203125,5356.0,4911.6
+CAMBRIDGE LAYOUT,91,12.9732903758183,77.6266700833542,,Halsoor,90,East,Watch - Low Lying,,,Bengaluru,900.8604736328125,0.43463134765625,4327.8,3394.4
+BHARATHI NAGARA,92,12.9879213450881,77.6114142619749,,Bharathi Nagar,91,East,Watch - Low Lying,,,Bengaluru,908.5123901367188,-0.90631103515625,3104.4,1629.4
+"RAJIV GANDHI COLONY ,NEAR QUEENS ROAD",93,12.9892315908177,77.6012056646917,,Shivaji Nagar,92,East,Watch - Low Lying,,,Bengaluru,915.1582641601562,-0.71343994140625,2862.3,610.6
+MURUGESHPALYA,94,12.9561352291091,77.6559917414575,,Konena Agrahara,113,East,Watch - Low Lying,,,Bengaluru,887.7167358398438,1.66363525390625,7194.2,6738.2
+SRINIVAGILU TANK BED LAYOUT,95,12.9362383124114,77.63672590623,,Ejipura,148,South,Watch - Low Lying,,,Bengaluru,883.3482666015625,-1.52374267578125,5765.8,4764.4
+SHANTHI NAGARA,96,12.9564860857783,77.5995507450686,,Shanthi Nagar,117,East,Watch - Low Lying,,,Bengaluru,896.87744140625,-1.2496337890625,3668.4,1285.3
+SAMPANGI RAMA NAGARA,97,12.9729386784169,77.5922263953977,,Shanthi Nagar,117,East,Watch - Low Lying,,,Bengaluru,912.8402099609375,4.77685546875,3427.2,938.4
+SEETHAPPA LAYOUT NEAR RABINDRANATH TAGORE LAYOUT,98,13.0338719413767,77.6037671559015,,Hebbala,21,East,Watch - Low Lying,,,Bengaluru,905.7634887695312,-0.89617919921875,1790.8,921.1
+BAMBOO BAZAR,99,12.9926509102014,77.6038238812386,,Shivaji Nagar,92,East,Watch - Low Lying,,,Bengaluru,921.8789672851562,1.99176025390625,2790.8,788.7
+munireddypalya anekappa block,100,13.0131255526489,77.5944385482952,,Hebbala,21,East,Watch - Low Lying,,,Bengaluru,929.3485717773438,-1.33807373046875,2416.7,395.8
+SHANKAR NAGAR,101,13.0311184601201,77.5711870842795,,Radhakrishna Temple,18,East,Watch - Low Lying,,,Bengaluru,919.27734375,-3.01019287109375,3907.1,1948.0
+"Govindapura,Nesar Nagavara",102,13.0336836305647,77.6150247006031,,Thanisandra,6,Yelahanka,Watch - Low Lying,,,Bengaluru,906.1875,-0.5028076171875,2348.6,2054.9
+ILLIYAS NAGAR KUMARSWAMY LAYOUT,103,12.9058296131737,77.5697855769244,,Shakambari Nagar,179,South,Watch - Low Lying,,,Bengaluru,897.4603271484375,-3.3468017578125,5094.2,2122.0
+MUNISUBBAREDDY LAYOUT HONGASANDRA,104,12.8989336873366,77.6284697894838,,Bommanahalli,175,Bommanahalli,Watch - Low Lying,,,Bengaluru,890.7003173828125,-0.543212890625,5916.5,4394.1
+AMBEDKAR COLONY NEAR HONGASANDRA,105,12.892686607447,77.6281468991609,,Bommanahalli,175,Bommanahalli,Watch - Low Lying,,,Bengaluru,887.634033203125,0.96630859375,6028.8,4459.9
+MICO LAYOUT,106,12.887502662661,77.6269561383418,,Bommanahalli,175,Bommanahalli,Watch - Low Lying,,,Bengaluru,888.3294067382812,-0.32025146484375,6073.1,4439.1
+ROYQAL MERIDIAN LAYOUT,107,12.8875862464811,77.6243630245224,,Bommanahalli,175,Bommanahalli,Watch - Low Lying,,,Bengaluru,893.9076538085938,0.21014404296875,5937.0,4222.2
+VISHWA PRIYA NAGARA NEAR BEGUR MAIN RAOD,108,12.8820505434111,77.6290511776546,,Hongasandra,189,Bommanahalli,Watch - Low Lying,,,Bengaluru,894.9900512695312,-3.31597900390625,6304.7,4705.6
+BEGUR KERE AREA,109,12.8764046160013,77.624941297316,,Bommanahalli,175,Bommanahalli,Watch - Low Lying,,,Bengaluru,903.6840209960938,-0.4298095703125,6211.2,4462.2
+SUBASH NAGARA,110,12.8698824764384,77.6395408230583,,Begur,192,Bommanahalli,Watch - Low Lying,,,Bengaluru,902.1373901367188,0.538330078125,7207.1,5826.4
+GARVE BHAVI PALYA,111,12.8944407153102,77.637980096622,,Begur,192,Bommanahalli,Watch - Low Lying,,,Bengaluru,892.6246948242188,-0.32806396484375,6625.5,5348.8
+PARAPPAN AGRAHARA,112,12.880294295714,77.6611585673198,,HSR Layout,174,Bommanahalli,Watch - Low Lying,,,Bengaluru,900.171142578125,0.6798095703125,8735.1,7851.1
+G K LAYOUT,113,12.8736972746511,77.6603268039859,,HSR Layout,174,Bommanahalli,Watch - Low Lying,,,Bengaluru,913.9803466796875,0.63909912109375,8765.1,7830.5
+KUDLU VILLAGE,114,12.8894267732205,77.6575038153887,,HSR Layout,174,Bommanahalli,Watch - Low Lying,,,Bengaluru,902.317138671875,0.41650390625,8273.5,7381.8
+B.T.R GARDEN LAYOUT,115,12.8885118028988,77.6423639181386,,Singasandra,191,Bommanahalli,Watch - Low Lying,,,Bengaluru,910.2196044921875,-0.9619140625,7055.6,5850.8
+RAGHAVENDRA SLUM NEAR LAKSHMI LAYOUT,116,12.89072551613,77.631708269581,,Hongasandra,189,Bommanahalli,Watch - Low Lying,,,Bengaluru,887.291748046875,-0.37310791015625,6281.3,4808.2
+MUNIREDDY LAYOUT NEAR MANGAMMNAPALYA,117,12.905056828351,77.6371421706667,,Hongasandra,189,Bommanahalli,Watch - Low Lying,,,Bengaluru,892.2648315429688,0.27496337890625,6364.8,5135.8
+VYSHYA BANK COLONY NEAR AREKERE,118,12.8833498614989,77.6042850230189,,Arakere,193,Bommanahalli,Watch - Low Lying,,,Bengaluru,901.83251953125,-2.0445556640625,5455.3,2553.1
+KRISHNA LAYOUT NEAR HULIMAVU KERE,119,12.8778216573113,77.605805171246,,Arakere,193,Bommanahalli,Watch - Low Lying,,,Bengaluru,895.8255615234375,0.2314453125,5602.1,2772.3
+BDA LAYOUT,120,12.8578442680614,77.5914921841584,,JP Nagar,177,Bommanahalli,Watch - Low Lying,,,Bengaluru,914.7915649414062,0.40380859375,6177.6,2235.4
+PUTTENHALLI,121,12.9011915440869,77.5849201458667,,Byrasandra,169,South,Watch - Low Lying,,,Bengaluru,899.44970703125,0.35748291015625,5357.2,1109.3
+"ASHTA LAKSHMI LAYOUT ,PUTTENHALLI",122,12.901838949215,77.5866124577705,,Byrasandra,169,South,Watch - Low Lying,,,Bengaluru,904.5621948242188,-5.1544189453125,5277.2,1082.4
+GANAPATHPURA NEAR CHUNCHANGHATTA MAIN RAOD,123,12.8863083535853,77.5703904084562,,Shakambari Nagar,179,South,Watch - Low Lying,,,Bengaluru,914.0115356445312,-1.39825439453125,5311.7,2327.6
+HARI NAGAR NEAR KONANKUNTTE,124,12.8832966341697,77.5752011006453,,Shakambari Nagar,179,South,Watch - Low Lying,,,Bengaluru,918.4872436523438,0.87152099609375,5850.1,1989.0
+"VITTAL NAGAR NEAR ISRO LAYOUT,UTTARAHALLI",125,12.9026252348706,77.5538648525391,,Hemmigepura,198,RR Nagar,Watch - Low Lying,,,Bengaluru,856.325927734375,1.1351318359375,3427.4,3839.7
+sanjaynagar,126,12.9178341662909,77.5450093250347,,Hosakerehalli,161,South,Watch - Low Lying,,,Bengaluru,859.3857421875,2.41534423828125,2361.3,4746.7
+Yelechenahalli,127,12.9056508417207,77.5712721864802,,Shakambari Nagar,179,South,Watch - Low Lying,,,Bengaluru,895.3767700195312,-0.15423583984375,5257.9,1976.0
+Kanakanagar-Near kumaraswamylayout,128,12.9024803332078,77.5717608637709,,Shakambari Nagar,179,South,Watch - Low Lying,,,Bengaluru,896.9310913085938,0.53704833984375,5332.7,1969.0
+Dorakere,129,12.9033576655262,77.5457117499136,,Hemmigepura,198,RR Nagar,Watch - Low Lying,,,Bengaluru,854.3823852539062,-1.32196044921875,2615.0,4733.3
