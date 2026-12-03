@@ -10,10 +10,30 @@ This repository builds a reproducible geospatial analysis pipeline from Bengalur
 - `src/`: reusable extraction, parsing, spatial analysis, rainfall, mapping, and path configuration modules.
 - `outputs/`: generated rainfall chart and interactive GIS map.
 - `main.py`: end-to-end command-line pipeline.
+- `download_datasets.py`: optional helper to refresh/check upstream datasets.
 
 ## Data sources
 
 The supplied source files include a Copernicus DEM archive, OpenStreetMap node/location metadata, BBMP/KGIS flood inventories in KML, and Bengaluru rainfall observations. Retain the source attribution and licensing terms distributed with each dataset. Ward assignment uses the nearest available ward-labelled flood-inventory location; the supplied location metadata identifies Bengaluru but does not contain ward boundaries. OSM proximity fields are calculated from tagged nodes in the supplied OSM extract, so a missing distance means the extract has no matching tagged nodes.
+
+## Dataset acquisition helper
+
+`download_datasets.py` creates the `data/raw/` directory structure, requests
+daily rainfall from NASA POWER and road/drainage node data from OpenStreetMap's
+Overpass API, and checks whether the OpenCity KML files and Copernicus DEM are
+already present. It prints source links for missing KML/DEM files; it does not
+download those files itself.
+
+Run it from the repository root when you intend to refresh/check source data:
+
+```powershell
+python download_datasets.py
+```
+
+This script makes external network requests and successful rainfall/OSM
+requests overwrite the corresponding files in `data/raw/`. Review or back up
+those files before running it if you need to preserve the current inputs. The
+analysis pipeline is run separately with `python main.py`.
 
 ## Installation
 
